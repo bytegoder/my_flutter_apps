@@ -1,2 +1,11 @@
-# my_flutter_apps
-My Flutter mobile development projects and learning journey
+# Flutter Projeleri 📱
+
+Flutter ile mobil uygulama geliştirme yolculuğum.
+
+## Projeler
+- 🚀 Yakında projeler eklenecek...
+
+## Teknolojiler
+- Flutter & Dart
+- Firebase
+- REST API
